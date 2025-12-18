@@ -1,0 +1,12 @@
+name: Hello World Pipeline
+on: push
+jobs:
+my-job
+runs_on: ubuntu_latest
+steps:
+-name: my-step
+run: echo "Hello Wrold"
+-name: my-name
+run: echo "Abitha"
+-name: my-rollno
+run: echo "24cb001"
